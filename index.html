@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee Details</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="./employee.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #4b6376;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      padding: 15px 30px;
+      background: #264156;
+      font-size: 18px;
+      height: 70px;
+    }
+
+    header h1 {
+      color: #f3f0f2;
+      text-align: center;
+      margin-left: 550px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      margin-right: 600px;
+    }
+    .logout{
+      cursor: pointer;
+    }
+    .container {
+      align-items: flex-start;
+      background-image: url("");
+      background-size: cover;
+      height: 700px;
+      width: 100%;
+      padding: 50px;
+    }
+ .form-section {
+      display: flex;
+      gap: 30px;
+    }
+    .form-box, .search-box {
+      background-image: url("https://mimoiq.com/wp-content/uploads/2021/07/bgv.jpg");
+      padding: 70px;
+      border-radius: 10px;
+      width: 600px;
+    }
+    .form-box h2 {
+      color: #ffffff;
+      margin-bottom: 20px;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #8f8d8d;
+      border-radius: 6px;
+      font-size: 16px;
+      background-color: #5857586e;
+    }
+    .btn {
+      background: #828181c2;
+      color: rgb(255, 255, 255);
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      width: 100%;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #a6aeb2;
+    }
+    .form2{
+      background-color: #74a7be;
+      width: 500px;
+      border-radius: 10px;
+    }
+    #emp{
+      width: 400px;
+      background-color: #f3f0f2;
+    }
+    .btn2{
+      width: 400px;
+      background: #ebe9e9;
+      color: rgb(22, 16, 16);
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqNN1uwnDsepB2fyvuPr0hUhdS7QvlqaYoTw&s" width="50px" height="50px" alt="">
+<h1>WALMART</h1>
+<img class="logout" src="https://thumbs.dreamstime.com/b/logout-special-cyan-blue-square-button-isolated-reflected-abstract-illustration-90194395.jpg" alt="" width="50px" height="50px">
+</header>
+
+<section class="container">
+  <div class="form-section">
+    <div class="form-box">
+      <h2>Add Employee Details</h2>
+      <input  type="text" id="empId" placeholder="Employee Id">
+      <input type="text" id="empName" placeholder="Employee Name">
+      <input type="text" id="empAddress" placeholder="Employee Address">
+      <input type="text" id="empDesignation" placeholder="Employee Designation">
+      <input type="text" id="empExperience" placeholder="Employee Experience">
+      <input type="number" id="empSalary" placeholder="Employee Salary">
+      <button class="btn" onclick="addEmployee()">Add Employee</button>
+    </div>
+
+<div class="form2 col-4">
+    <form>
+            <img src="https://thumbs.dreamstime.com/b/blue-background-network-people-few-standing-out-358955330.jpg" width="100%" height="300px" alt="">
+
+      <input class="mx-5 mt-5" type="text" id="emp" placeholder="Search Id">
+      <button class="btn2 mx-5" onclick="searchEmployee()">Search</button>
+      <div id="result"></div>
+      
+
+    </form>
+</div>
+
+  </div>
+</section>
+</body>
+</html>
